@@ -1,0 +1,15 @@
+.image-ext picture {
+  display: block;
+  line-height: 0;
+}
+
+.image-ext img {
+  width: 100%;
+  height: auto;
+}
+
+.image-ext em {
+  display: block;
+  margin-top: 0.5rem;
+  font-style: italic;
+}

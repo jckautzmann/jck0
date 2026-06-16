@@ -214,5 +214,30 @@
         "valueType": "string"
       }
     ]
+  },
+  {
+    "id": "image-ext",
+    "fields": [
+      {
+        "component": "reference",
+        "name": "image",
+        "label": "Image"
+      },
+      {
+        "component": "text",
+        "name": "imageAlt",
+        "label": "Alt"
+      },
+      {
+        "component": "text",
+        "name": "imageTitle",
+        "label": "Caption"
+      },
+      {
+        "component": "text",
+        "name": "imageMimeType",
+        "label": "imageMimeType"
+      }
+    ]
   }
 ]
